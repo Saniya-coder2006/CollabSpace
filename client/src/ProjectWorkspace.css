@@ -1,0 +1,846 @@
+/* =========================================================
+   COLLABSPACE — VS CODE STYLE WORKSPACE
+   ========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.workspace {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================================================
+   TOP BAR
+   ========================================================= */
+
+.workspace-topbar {
+  height: 54px;
+  min-height: 54px;
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+}
+
+.workspace-brand-area {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.back-btn {
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #c9d1d9;
+  font-size: 21px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.back-btn:hover {
+  background: #21262d;
+}
+
+.workspace-logo {
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.workspace-logo span {
+  margin-right: 6px;
+}
+
+.workspace-divider {
+  width: 1px;
+  height: 22px;
+  background: #30363d;
+  margin: 0 14px;
+}
+
+.workspace-project-name {
+  color: #8b949e;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.workspace-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.workspace-status {
+  color: #8b949e;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-dot,
+.footer-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #3fb950;
+  display: inline-block;
+}
+
+.member-count {
+  color: #8b949e;
+  font-size: 13px;
+}
+
+.run-project-btn {
+  border: 1px solid #238636;
+  background: #238636;
+  color: white;
+  border-radius: 6px;
+  padding: 7px 13px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.run-project-btn:hover {
+  background: #2ea043;
+}
+
+/* =========================================================
+   MAIN WORKSPACE
+   ========================================================= */
+
+.workspace-main {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr) 320px;
+  overflow: hidden;
+}
+
+/* =========================================================
+   EXPLORER
+   ========================================================= */
+
+.explorer-panel {
+  min-width: 0;
+  background: #0d1117;
+  border-right: 1px solid #30363d;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.panel-heading {
+  height: 40px;
+  min-height: 40px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #8b949e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.panel-action-btn {
+  width: 25px;
+  height: 25px;
+  border: 0;
+  background: transparent;
+  color: #8b949e;
+  font-size: 19px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.panel-action-btn:hover {
+  background: #21262d;
+  color: #e6edf3;
+}
+
+.project-folder-title {
+  height: 32px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #c9d1d9;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.file-tree {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding-bottom: 10px;
+}
+
+.tree-item {
+  width: 100%;
+  height: 28px;
+  border: 0;
+  background: transparent;
+  color: #c9d1d9;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.tree-item:hover {
+  background: #161b22;
+}
+
+.tree-item.active-file {
+  background: #1f6feb33;
+  color: #ffffff;
+}
+
+.tree-arrow {
+  width: 10px;
+  color: #8b949e;
+}
+
+.tree-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.folder-item {
+  font-weight: 500;
+}
+
+.empty-files {
+  padding: 20px 14px;
+  color: #6e7681;
+  font-size: 12px;
+}
+
+/* =========================================================
+   NEW FILE
+   ========================================================= */
+
+.new-file-box {
+  margin: 5px 8px 8px;
+  padding: 8px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+}
+
+.new-file-box input {
+  width: 100%;
+  height: 30px;
+  border: 1px solid #484f58;
+  border-radius: 4px;
+  background: #0d1117;
+  color: #e6edf3;
+  padding: 0 8px;
+  outline: none;
+  font-size: 12px;
+}
+
+.new-file-box input:focus {
+  border-color: #58a6ff;
+}
+
+.new-file-actions {
+  display: flex;
+  gap: 5px;
+  margin-top: 7px;
+}
+
+.new-file-actions button {
+  flex: 1;
+  border: 1px solid #30363d;
+  border-radius: 4px;
+  background: #21262d;
+  color: #c9d1d9;
+  padding: 5px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.new-file-actions button:first-child {
+  background: #238636;
+  border-color: #238636;
+  color: white;
+}
+
+/* =========================================================
+   EDITOR
+   ========================================================= */
+
+.editor-panel {
+  min-width: 0;
+  min-height: 0;
+  background: #0d1117;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.editor-tabs {
+  height: 40px;
+  min-height: 40px;
+  display: flex;
+  align-items: stretch;
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+  overflow-x: auto;
+}
+
+.editor-tab {
+  min-width: 120px;
+  max-width: 190px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border-right: 1px solid #30363d;
+  color: #8b949e;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.editor-tab:hover {
+  background: #1c2128;
+}
+
+.editor-tab.active-tab {
+  background: #0d1117;
+  color: #e6edf3;
+  border-top: 1px solid #58a6ff;
+}
+
+.tab-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.unsaved-dot {
+  color: #e6edf3;
+  font-size: 8px;
+}
+
+.tab-close {
+  border: 0;
+  background: transparent;
+  color: #8b949e;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 3px;
+  padding: 0 3px;
+}
+
+.tab-close:hover {
+  background: #30363d;
+  color: #fff;
+}
+
+.editor-toolbar {
+  height: 35px;
+  min-height: 35px;
+  background: #0d1117;
+  border-bottom: 1px solid #21262d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+
+.editor-file-path {
+  color: #8b949e;
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.path-separator {
+  margin: 0 4px;
+  color: #484f58;
+}
+
+.editor-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.save-btn {
+  border: 1px solid #30363d;
+  background: #21262d;
+  color: #c9d1d9;
+  border-radius: 5px;
+  padding: 4px 9px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background: #30363d;
+}
+
+.save-btn.saved-state {
+  color: #3fb950;
+}
+
+.delete-file-btn {
+  border: 1px solid #30363d;
+  background: transparent;
+  color: #8b949e;
+  border-radius: 5px;
+  padding: 4px 7px;
+  cursor: pointer;
+}
+
+.delete-file-btn:hover {
+  background: #21262d;
+  color: #f85149;
+}
+
+.monaco-container {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.no-file-selected {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #8b949e;
+}
+
+.no-file-icon {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.no-file-selected h3 {
+  margin: 0 0 6px;
+  color: #c9d1d9;
+}
+
+.no-file-selected p {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* =========================================================
+   TERMINAL
+   ========================================================= */
+
+.terminal-panel {
+  height: 145px;
+  min-height: 145px;
+  background: #090c10;
+  border-top: 1px solid #30363d;
+  display: flex;
+  flex-direction: column;
+}
+
+.terminal-header {
+  height: 34px;
+  min-height: 34px;
+  border-bottom: 1px solid #21262d;
+  display: flex;
+  align-items: center;
+  padding-left: 12px;
+}
+
+.terminal-tabs {
+  display: flex;
+  gap: 20px;
+  height: 100%;
+  align-items: center;
+}
+
+.terminal-tab {
+  color: #6e7681;
+  font-size: 11px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.terminal-tab.active {
+  color: #e6edf3;
+  border-bottom: 1px solid #58a6ff;
+}
+
+.terminal-content {
+  padding: 12px;
+  color: #8b949e;
+  font-family: Consolas, monospace;
+  font-size: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.terminal-prompt {
+  color: #3fb950;
+}
+
+/* =========================================================
+   CHAT PANEL
+   ========================================================= */
+
+.chat-panel {
+  min-width: 0;
+  min-height: 0;
+  background: #0d1117;
+  border-left: 1px solid #30363d;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header */
+
+.chat-header {
+  height: 58px;
+  min-height: 58px;
+  padding: 0 14px;
+  border-bottom: 1px solid #30363d;
+  display: flex;
+  align-items: center;
+  background: #161b22;
+}
+
+.chat-title {
+  color: #e6edf3;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.chat-subtitle {
+  margin-top: 3px;
+  color: #6e7681;
+  font-size: 11px;
+}
+
+/* Messages */
+
+.chat-messages {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 15px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Individual message */
+
+.chat-message {
+  max-width: 88%;
+  display: flex;
+  flex-direction: column;
+}
+
+.other-message {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.my-message {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+/* User name */
+
+.message-user {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 5px;
+  color: #8b949e;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.my-message .message-user {
+  flex-direction: row-reverse;
+}
+
+.message-avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #30363d;
+  color: #e6edf3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+}
+
+/* Bubble */
+
+.message-bubble {
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.other-message .message-bubble {
+  background: #21262d;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+  border-top-left-radius: 3px;
+}
+
+.my-message .message-bubble {
+  background: #1f6feb;
+  color: white;
+  border-top-right-radius: 3px;
+}
+
+/* Time */
+
+.message-time {
+  margin-top: 4px;
+  color: #484f58;
+  font-size: 9px;
+}
+
+/* Empty chat */
+
+.empty-chat {
+  flex: 1;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  color: #6e7681;
+}
+
+.empty-chat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #161b22;
+  border: 1px solid #30363d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.empty-chat h4 {
+  margin: 0 0 5px;
+  color: #c9d1d9;
+  font-size: 13px;
+}
+
+.empty-chat p {
+  margin: 0;
+  font-size: 11px;
+}
+
+/* Chat input */
+
+.chat-input-area {
+  min-height: 52px;
+  padding: 8px 10px;
+  border-top: 1px solid #30363d;
+  background: #161b22;
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.chat-input-area textarea {
+  flex: 1;
+  min-width: 0;
+  max-height: 100px;
+  resize: none;
+  border: 1px solid #30363d;
+  border-radius: 7px;
+  background: #0d1117;
+  color: #e6edf3;
+  padding: 9px 10px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.chat-input-area textarea:focus {
+  border-color: #58a6ff;
+}
+
+.chat-input-area textarea::placeholder {
+  color: #6e7681;
+}
+
+.send-message-btn {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 7px;
+  background: #238636;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.send-message-btn:hover:not(:disabled) {
+  background: #2ea043;
+}
+
+.send-message-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.chat-hint {
+  padding: 0 10px 8px;
+  background: #161b22;
+  color: #484f58;
+  font-size: 9px;
+  text-align: center;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.workspace-footer {
+  height: 24px;
+  min-height: 24px;
+  background: #161b22;
+  border-top: 1px solid #30363d;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  padding: 0 12px;
+  color: #6e7681;
+  font-size: 10px;
+}
+
+.workspace-footer > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* =========================================================
+   SCROLLBARS
+   ========================================================= */
+
+.file-tree::-webkit-scrollbar,
+.chat-messages::-webkit-scrollbar,
+.editor-tabs::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.file-tree::-webkit-scrollbar-track,
+.chat-messages::-webkit-scrollbar-track,
+.editor-tabs::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.file-tree::-webkit-scrollbar-thumb,
+.chat-messages::-webkit-scrollbar-thumb,
+.editor-tabs::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 10px;
+}
+
+.file-tree::-webkit-scrollbar-thumb:hover,
+.chat-messages::-webkit-scrollbar-thumb:hover,
+.editor-tabs::-webkit-scrollbar-thumb:hover {
+  background: #484f58;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1000px) {
+  .workspace-main {
+    grid-template-columns: 190px minmax(0, 1fr) 270px;
+  }
+
+  .workspace-status {
+    display: none;
+  }
+}
+
+@media (max-width: 800px) {
+  .workspace-main {
+    grid-template-columns: 180px minmax(0, 1fr);
+  }
+
+  .chat-panel {
+    display: none;
+  }
+
+  .member-count {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .workspace-main {
+    grid-template-columns: 1fr;
+  }
+
+  .explorer-panel {
+    display: none;
+  }
+
+  .workspace-project-name {
+    display: none;
+  }
+
+  .terminal-panel {
+    height: 110px;
+    min-height: 110px;
+  }
+}
